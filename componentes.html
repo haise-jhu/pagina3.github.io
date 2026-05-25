@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Componentes — Haise Estudios</title>
+  <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+  <nav class="navbar">
+    <a href="index.html" style="text-decoration:none;">
+      <span class="navbar__logo">Haise <em>Estudios</em></span>
+    </a>
+    <ul class="navbar__links">
+      <li><a href="index.html">Inicio</a></li>
+      <li><a href="servicios.html">Servicios</a></li>
+      <li><a href="componentes.html" style="color:var(--color-acento)">Componentes</a></li>
+      <li><a href="contacto.html">Contacto</a></li>
+    </ul>
+  </nav>
+
+  <div class="pagina-hero">
+    <span class="pagina-hero__etiqueta">✦ Hardware & Periféricos</span>
+    <h1 class="pagina-hero__titulo">Componentes</h1>
+    <p class="pagina-hero__desc">
+      Arma tu equipo ideal. Selecciona los componentes que necesitas y calcula el precio total al instante.
+    </p>
+  </div>
+
+  <div class="filtros">
+    <button class="filtro-btn activo" onclick="filtrar(this, 'todos')">Todos</button>
+    <button class="filtro-btn" onclick="filtrar(this, 'procesador')">Procesadores</button>
+    <button class="filtro-btn" onclick="filtrar(this, 'placa')">Placas Madre</button>
+    <button class="filtro-btn" onclick="filtrar(this, 'memoria')">Memoria</button>
+    <button class="filtro-btn" onclick="filtrar(this, 'almacenamiento')">Almacenamiento</button>
+    <button class="filtro-btn" onclick="filtrar(this, 'grafica')">Gráficas</button>
+    <button class="filtro-btn" onclick="filtrar(this, 'fuente')">Fuentes de Poder</button>
+    <button class="filtro-btn" onclick="filtrar(this, 'gabinete')">Gabinetes</button>
+    <button class="filtro-btn" onclick="filtrar(this, 'periferico')">Periféricos</button>
+  </div>
+
+  <section class="componentes-seccion">
+    <div class="componentes-grid" id="gridComponentes">
+
+      <div class="componente-card" data-categoria="procesador" onclick="toggleCard(this)">
+        <div class="componente-card__imagen">
+          <span class="componente-card__badge">NUEVO</span>
+          <img src="https://images.unsplash.com/photo-1591799264318-7e6ef8ddb7ea?w=500&auto=format&fit=crop&q=60" alt="Intel Core i5" class="componente-card__img">
+        </div>
+        <div class="componente-card__info">
+          <p class="componente-card__categoria">Procesador</p>
+          <p class="componente-card__nombre">Intel Core i5-12400</p>
+          <p class="componente-card__marca">6 núcleos · 12 hilos · 4.4GHz</p>
+          <div class="componente-card__footer">
+            <span class="componente-card__precio">S/ 750</span>
+            <input type="checkbox" class="componente-card__checkbox" data-precio="750" data-nombre="Intel Core i5-12400">
+          </div>
+        </div>
+      </div>
+
+      <div class="componente-card" data-categoria="procesador" onclick="toggleCard(this)">
+        <div class="componente-card__imagen">
+          <img src="https://images.unsplash.com/photo-1591799264318-7e6ef8ddb7ea?w=500&auto=format&fit=crop&q=60" alt="AMD Ryzen 5" class="componente-card__img">
+        </div>
+        <div class="componente-card__info">
+          <p class="componente-card__categoria">Procesador</p>
+          <p class="componente-card__nombre">AMD Ryzen 5 5600</p>
+          <p class="componente-card__marca">6 núcleos · 12 hilos · 4.4GHz</p>
+          <div class="componente-card__footer">
+            <span class="componente-card__precio">S/ 620</span>
+            <input type="checkbox" class="componente-card__checkbox" data-precio="620" data-nombre="AMD Ryzen 5 5600">
+          </div>
+        </div>
+      </div>
+
+      <div class="componente-card" data-categoria="placa" onclick="toggleCard(this)">
+        <div class="componente-card__imagen">
+          <img src="https://images.unsplash.com/photo-1562976540-1502c2145186?w=500&auto=format&fit=crop&q=60" alt="Motherboard ASUS" class="componente-card__img">
+        </div>
+        <div class="componente-card__info">
+          <p class="componente-card__categoria">Placa Madre</p>
+          <p class="componente-card__nombre">ASUS Prime B550M-A</p>
+          <p class="componente-card__marca">Socket AM4 · DDR4 · PCIe 4.0</p>
+          <div class="componente-card__footer">
+            <span class="componente-card__precio">S/ 450</span>
+            <input type="checkbox" class="componente-card__checkbox" data-precio="450" data-nombre="ASUS Prime B550M-A">
+          </div>
+        </div>
+      </div>
+
+      <div class="componente-card" data-categoria="placa" onclick="toggleCard(this)">
+        <div class="componente-card__imagen">
+          <img src="https://images.unsplash.com/photo-1562976540-1502c2145186?w=500&auto=format&fit=crop&q=60" alt="Motherboard MSI" class="componente-card__img">
+        </div>
+        <div class="componente-card__info">
+          <p class="componente-card__categoria">Placa Madre</p>
+          <p class="componente-card__nombre">MSI PRO B760M-P</p>
+          <p class="componente-card__marca">Socket LGA1700 · DDR5 · mATX</p>
+          <div class="componente-card__footer">
+            <span class="componente-card__precio">S/ 520</span>
+            <input type="checkbox" class="componente-card__checkbox" data-precio="520" data-nombre="MSI PRO B760M-P">
+          </div>
+        </div>
+      </div>
+
+      <div class="componente-card" data-categoria="memoria" onclick="toggleCard(this)">
+        <div class="componente-card__imagen">
+          <img src="https://images.unsplash.com/photo-1541029071515-84cc54f84dc5?w=500&auto=format&fit=crop&q=60" alt="RAM Kingston" class="componente-card__img">
+        </div>
+        <div class="componente-card__info">
+          <p class="componente-card__categoria">Memoria RAM</p>
+          <p class="componente-card__nombre">Kingston 16GB DDR4</p>
+          <p class="componente-card__marca">3200MHz · Kit 2x8GB</p>
+          <div class="componente-card__footer">
+            <span class="componente-card__precio">S/ 280</span>
+            <input type="checkbox" class="componente-card__checkbox" data-precio="280" data-nombre="Kingston 16GB DDR4">
+          </div>
+        </div>
+      </div>
+
+      <div class="componente-card" data-categoria="memoria" onclick="toggleCard(this)">
+        <div class="componente-card__imagen">
+          <img src="https://images.unsplash.com/photo-1541029071515-84cc54f84dc5?w=500&auto=format&fit=crop&q=60" alt="RAM Corsair" class="componente-card__img">
+        </div>
+        <div class="componente-card__info">
+          <p class="componente-card__categoria">Memoria RAM</p>
+          <p class="componente-card__nombre">Corsair 32GB DDR5</p>
+          <p class="componente-card__marca">5600MHz · Kit 2x16GB</p>
+          <div class="componente-card__footer">
+            <span class="componente-card__precio">S/ 580</span>
+            <input type="checkbox" class="componente-card__checkbox" data-precio="580" data-nombre="Corsair 32GB DDR5">
+          </div>
+        </div>
+      </div>
+
+      <div class="componente-card" data-categoria="almacenamiento" onclick="toggleCard(this)">
+        <div class="componente-card__imagen">
+          <img src="https://images.unsplash.com/photo-1544244015-0df4b3ffc6b0?w=500&auto=format&fit=crop&q=60" alt="SSD M.2" class="componente-card__img">
+        </div>
+        <div class="componente-card__info">
+          <p class="componente-card__categoria">Almacenamiento</p>
+          <p class="componente-card__nombre">SSD Samsung 1TB</p>
+          <p class="componente-card__marca">NVMe M.2 · 3500MB/s</p>
+          <div class="componente-card__footer">
+            <span class="componente-card__precio">S/ 320</span>
+            <input type="checkbox" class="componente-card__checkbox" data-precio="320" data-nombre="SSD Samsung 1TB">
+          </div>
+        </div>
+      </div>
+
+      <div class="componente-card" data-categoria="grafica" onclick="toggleCard(this)">
+        <div class="componente-card__imagen">
+          <span class="componente-card__badge">TOP</span>
+          <img src="https://images.unsplash.com/photo-1591488320449-011701bb6704?w=500&auto=format&fit=crop&q=60" alt="Tarjeta de video" class="componente-card__img">
+        </div>
+        <div class="componente-card__info">
+          <p class="componente-card__categoria">Tarjeta Gráfica</p>
+          <p class="componente-card__nombre">RX 6600 XT 8GB</p>
+          <p class="componente-card__marca">AMD · GDDR6 · PCIe 4.0</p>
+          <div class="componente-card__footer">
+            <span class="componente-card__precio">S/ 1,100</span>
+            <input type="checkbox" class="componente-card__checkbox" data-precio="1100" data-nombre="RX 6600 XT 8GB">
+          </div>
+        </div>
+      </div>
+
+      <div class="componente-card" data-categoria="fuente" onclick="toggleCard(this)">
+        <div class="componente-card__imagen">
+          <img src="https://images.unsplash.com/photo-1587202372775-e229f172b9d7?w=500&auto=format&fit=crop&q=60" alt="Fuente de Poder" class="componente-card__img">
+        </div>
+        <div class="componente-card__info">
+          <p class="componente-card__categoria">Fuente de Poder</p>
+          <p class="componente-card__nombre">EVGA 600W W1</p>
+          <p class="componente-card__marca">Certificación 80 Plus White</p>
+          <div class="componente-card__footer">
+            <span class="componente-card__precio">S/ 240</span>
+            <input type="checkbox" class="componente-card__checkbox" data-precio="240" data-nombre="EVGA 600W W1">
+          </div>
+        </div>
+      </div>
+
+      <div class="componente-card" data-categoria="fuente" onclick="toggleCard(this)">
+        <div class="componente-card__imagen">
+          <img src="https://images.unsplash.com/photo-1587202372775-e229f172b9d7?w=500&auto=format&fit=crop&q=60" alt="Fuente Corsair" class="componente-card__img">
+        </div>
+        <div class="componente-card__info">
+          <p class="componente-card__categoria">Fuente de Poder</p>
+          <p class="componente-card__nombre">Corsair RM750e</p>
+          <p class="componente-card__marca">750W · 80 Plus Gold · Modular</p>
+          <div class="componente-card__footer">
+            <span class="componente-card__precio">S/ 490</span>
+            <input type="checkbox" class="componente-card__checkbox" data-precio="490" data-nombre="Corsair RM750e">
+          </div>
+        </div>
+      </div>
+
+      <div class="componente-card" data-categoria="gabinete" onclick="toggleCard(this)">
+        <div class="componente-card__imagen">
+          <img src="https://images.unsplash.com/photo-1624705002806-5d72df19c3ad?w=500&auto=format&fit=crop&q=60" alt="Case PC" class="componente-card__img">
+        </div>
+        <div class="componente-card__info">
+          <p class="componente-card__categoria">Gabinete</p>
+          <p class="componente-card__nombre">Antryx FX 900 Vidrio</p>
+          <p class="componente-card__marca">4 Fanes ARGB incluidos · ATX</p>
+          <div class="componente-card__footer">
+            <span class="componente-card__precio">S/ 210</span>
+            <input type="checkbox" class="componente-card__checkbox" data-precio="210" data-nombre="Antryx FX 900 Vidrio">
+          </div>
+        </div>
+      </div>
+
+      <div class="componente-card" data-categoria="periferico" onclick="toggleCard(this)">
+        <div class="componente-card__imagen">
+          <img src="https://images.unsplash.com/photo-1618384887929-16ec33fab9ef?w=500&auto=format&fit=crop&q=60" alt="Teclado mecanico" class="componente-card__img">
+        </div>
+        <div class="componente-card__info">
+          <p class="componente-card__categoria">Periférico</p>
+          <p class="componente-card__nombre">Teclado Mecánico RGB</p>
+          <p class="componente-card__marca">Switch Blue · Formato TKL</p>
+          <div class="componente-card__footer">
+            <span class="componente-card__precio">S/ 220</span>
+            <input type="checkbox" class="componente-card__checkbox" data-precio="220" data-nombre="Teclado Mecánico RGB">
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+    <div class="calculadora" id="calculadora">
+      <div class="calculadora__info">
+        <span class="calculadora__label">Tu build actual</span>
+        <span class="calculadora__count" id="countItems">0 componentes seleccionados</span>
+        <span class="calculadora__items" id="listaItems">Selecciona componentes arriba</span>
+      </div>
+      <div class="calculadora__total" id="totalPrecio">S/ 0</div>
+      <div class="calculadora__acciones">
+        <button class="calculadora__limpiar" onclick="limpiarSeleccion()">Limpiar</button>
+        <button class="boton boton--primario" onclick="cotizar()">Cotizar build</button>
+      </div>
+    </div>
+
+  </section>
+
+  <a href="https://wa.me/5491123456789" class="whatsapp-flotante" target="_blank" rel="noopener noreferrer" title="Escríbenos por WhatsApp">
+    <span class="whatsapp-flotante__icono">💬</span>
+  </a>
+
+  <script>
+    /* --- JAVASCRIPT: INTERACTIVIDAD EN IMÁGENES (EFECTO LUPA) --- */
+    document.querySelectorAll('.componente-card__imagen').forEach(contenedor => {
+      const img = contenedor.querySelector('.componente-card__img');
+
+      if (img) {
+        // Activa la escala de zoom al entrar el cursor
+        contenedor.addEventListener('mouseenter', () => {
+          contenedor.classList.add('zoom-active');
+        });
+
+        // Modifica dinámicamente el origen de coordenadas de la imagen según el mouse
+        contenedor.addEventListener('mousemove', (e) => {
+          const rect = contenedor.getBoundingClientRect();
+          const x = ((e.clientX - rect.left) / rect.width) * 100;
+          const y = ((e.clientY - rect.top) / rect.height) * 100;
+          
+          img.style.transformOrigin = `${x}% ${y}%`;
+        });
+
+        // Restablece los valores al retirar el mouse
+        contenedor.addEventListener('mouseleave', () => {
+          contenedor.classList.remove('zoom-active');
+          img.style.transformOrigin = 'center center';
+        });
+      }
+    });
+
+
+    /* --- LÓGICA DE SELECCIÓN Y CARRITO --- */
+    function toggleCard(card) {
+      const checkbox = card.querySelector('.componente-card__checkbox');
+      if (event.target === checkbox) return;
+      checkbox.checked = !checkbox.checked;
+      card.classList.toggle('seleccionada', checkbox.checked);
+      calcularTotal();
+    }
+
+    document.querySelectorAll('.componente-card__checkbox').forEach(cb => {
+      cb.addEventListener('change', function() {
+        const card = this.closest('.componente-card');
+        card.classList.toggle('seleccionada', this.checked);
+        calcularTotal();
+      });
+    });
+
+    function calcularTotal() {
+      const checks = document.querySelectorAll('.componente-card__checkbox:checked');
+      let total = 0;
+      let nombres = [];
+
+      checks.forEach(cb => {
+        total += parseInt(cb.dataset.precio);
+        nombres.push(cb.dataset.nombre);
+      });
+
+      document.getElementById('totalPrecio').textContent = `S/ ${total.toLocaleString()}`;
+      document.getElementById('countItems').textContent =
+        `${checks.length} componente${checks.length !== 1 ? 's' : ''} seleccionado${checks.length !== 1 ? 's' : ''}`;
+      document.getElementById('listaItems').textContent =
+        nombres.length > 0 ? nombres.join(', ') : 'Selecciona componentes arriba';
+    }
+
+    function limpiarSeleccion() {
+      document.querySelectorAll('.componente-card__checkbox').forEach(cb => {
+        cb.checked = false;
+        cb.closest('.componente-card').classList.remove('seleccionada');
+      });
+      calcularTotal();
+    }
+
+    function cotizar() {
+      const checks = document.querySelectorAll('.componente-card__checkbox:checked');
+      if (checks.length === 0) {
+        alert('Selecciona al menos un componente para cotizar tu build.');
+        return;
+      }
+      const total = document.getElementById('totalPrecio').textContent;
+      const lista = Array.from(checks).map(cb => `• ${cb.dataset.nombre} — S/ ${cb.dataset.precio}`).join('\n');
+      alert(`Tu build:\n\n${lista}\n\nTotal: ${total}\n\nNos pondremos en contacto contigo.`);
+    }
+
+    function filtrar(btn, categoria) {
+      document.querySelectorAll('.filtro-btn').forEach(b => b.classList.remove('activo'));
+      btn.classList.add('activo');
+
+      document.querySelectorAll('.componente-card').forEach(card => {
+        if (categoria === 'todos' || card.dataset.categoria === categoria) {
+          card.style.display = '';
+        } else {
+          card.style.display = 'none';
+        }
+      });
+    }
+  </script>
+
+</body>
+</html>

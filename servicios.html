@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Servicios — Haise Estudios</title>
+  <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+  <!-- BARRA DE NAVEGACION -->
+  <nav class="navbar">
+    <a href="index.html" style="text-decoration:none;">
+      <span class="navbar__logo">Haise <em>Estudios</em></span>
+    </a>
+    <ul class="navbar__links">
+      <li><a href="index.html">Inicio</a></li>
+      <li><a href="servicios.html" style="color:var(--color-acento)">Servicios</a></li>
+      <li><a href="componentes.html">Componentes</a></li>
+      <li><a href="contacto.html">Contacto</a></li>
+    </ul>
+  </nav>
+
+  <!-- HERO DE PÁGINA -->
+  <div class="pagina-hero">
+    <span class="pagina-hero__etiqueta">✦ Lo que ofrecemos</span>
+    <h1 class="pagina-hero__titulo">Nuestros Servicios</h1>
+    <p class="pagina-hero__desc">
+      Selecciona los servicios que necesitas y el precio total se calculará automáticamente.
+    </p>
+  </div>
+
+  <!-- GRID DE SERVICIOS -->
+  <section class="servicios-seccion">
+    <div class="servicios-grid" id="gridServicios">
+
+      <!-- CARD 1 -->
+      <div class="servicio-card" onclick="toggleCard(this, 0)">
+        <div class="servicio-card__imagen">
+          <div class="servicio-card__imagen-placeholder">
+            <span>◈</span>
+            <p>Imagen servicio</p>
+          </div>
+          <!-- <img src="ruta-imagen.jpg" alt="Mantenimiento PC"> -->
+        </div>
+        <div class="servicio-card__info">
+          <p class="servicio-card__nombre">Mantenimiento PC</p>
+          <p class="servicio-card__desc">Limpieza, revisión de componentes y optimización del sistema.</p>
+          <div class="servicio-card__footer">
+            <span class="servicio-card__precio">S/ 80</span>
+            <input type="checkbox" class="servicio-card__checkbox" data-precio="80" data-nombre="Mantenimiento PC">
+          </div>
+        </div>
+      </div>
+
+      <!-- CARD 2 -->
+      <div class="servicio-card" onclick="toggleCard(this, 1)">
+        <div class="servicio-card__imagen">
+          <div class="servicio-card__imagen-placeholder">
+            <span>◈</span>
+            <p>Imagen servicio</p>
+          </div>
+        </div>
+        <div class="servicio-card__info">
+          <p class="servicio-card__nombre">Instalación de Sistema</p>
+          <p class="servicio-card__desc">Instalación y configuración de Windows 10/11 con drivers.</p>
+          <div class="servicio-card__footer">
+            <span class="servicio-card__precio">S/ 60</span>
+            <input type="checkbox" class="servicio-card__checkbox" data-precio="60" data-nombre="Instalación de Sistema">
+          </div>
+        </div>
+      </div>
+
+      <!-- CARD 3 -->
+      <div class="servicio-card" onclick="toggleCard(this, 2)">
+        <div class="servicio-card__imagen">
+          <div class="servicio-card__imagen-placeholder">
+            <span>◈</span>
+            <p>Imagen servicio</p>
+          </div>
+        </div>
+        <div class="servicio-card__info">
+          <p class="servicio-card__nombre">Ensamblaje de PC</p>
+          <p class="servicio-card__desc">Armado profesional de computadora de escritorio desde cero.</p>
+          <div class="servicio-card__footer">
+            <span class="servicio-card__precio">S/ 150</span>
+            <input type="checkbox" class="servicio-card__checkbox" data-precio="150" data-nombre="Ensamblaje de PC">
+          </div>
+        </div>
+      </div>
+
+      <!-- CARD 4 -->
+      <div class="servicio-card" onclick="toggleCard(this, 3)">
+        <div class="servicio-card__imagen">
+          <div class="servicio-card__imagen-placeholder">
+            <span>◈</span>
+            <p>Imagen servicio</p>
+          </div>
+        </div>
+        <div class="servicio-card__info">
+          <p class="servicio-card__nombre">Reparación Laptop</p>
+          <p class="servicio-card__desc">Diagnóstico y reparación de fallas en laptops de cualquier marca.</p>
+          <div class="servicio-card__footer">
+            <span class="servicio-card__precio">S/ 120</span>
+            <input type="checkbox" class="servicio-card__checkbox" data-precio="120" data-nombre="Reparación Laptop">
+          </div>
+        </div>
+      </div>
+
+      <!-- CARD 5 -->
+      <div class="servicio-card" onclick="toggleCard(this, 4)">
+        <div class="servicio-card__imagen">
+          <div class="servicio-card__imagen-placeholder">
+            <span>◈</span>
+            <p>Imagen servicio</p>
+          </div>
+        </div>
+        <div class="servicio-card__info">
+          <p class="servicio-card__nombre">Recuperación de Datos</p>
+          <p class="servicio-card__desc">Recuperación de archivos perdidos en discos duros o USB.</p>
+          <div class="servicio-card__footer">
+            <span class="servicio-card__precio">S/ 200</span>
+            <input type="checkbox" class="servicio-card__checkbox" data-precio="200" data-nombre="Recuperación de Datos">
+          </div>
+        </div>
+      </div>
+
+      <!-- CARD 6 -->
+      <div class="servicio-card" onclick="toggleCard(this, 5)">
+        <div class="servicio-card__imagen">
+          <div class="servicio-card__imagen-placeholder">
+            <span>◈</span>
+            <p>Imagen servicio</p>
+          </div>
+        </div>
+        <div class="servicio-card__info">
+          <p class="servicio-card__nombre">Configuración de Red</p>
+          <p class="servicio-card__desc">Instalación y configuración de redes WiFi y cableadas.</p>
+          <div class="servicio-card__footer">
+            <span class="servicio-card__precio">S/ 90</span>
+            <input type="checkbox" class="servicio-card__checkbox" data-precio="90" data-nombre="Configuración de Red">
+          </div>
+        </div>
+      </div>
+
+      <!-- CARD 7 -->
+      <div class="servicio-card" onclick="toggleCard(this, 6)">
+        <div class="servicio-card__imagen">
+          <div class="servicio-card__imagen-placeholder">
+            <span>◈</span>
+            <p>Imagen servicio</p>
+          </div>
+        </div>
+        <div class="servicio-card__info">
+          <p class="servicio-card__nombre">Eliminación de Virus</p>
+          <p class="servicio-card__desc">Limpieza profunda de malware, virus y programas no deseados.</p>
+          <div class="servicio-card__footer">
+            <span class="servicio-card__precio">S/ 70</span>
+            <input type="checkbox" class="servicio-card__checkbox" data-precio="70" data-nombre="Eliminación de Virus">
+          </div>
+        </div>
+      </div>
+
+      <!-- CARD 8 -->
+      <div class="servicio-card" onclick="toggleCard(this, 7)">
+        <div class="servicio-card__imagen">
+          <div class="servicio-card__imagen-placeholder">
+            <span>◈</span>
+            <p>Imagen servicio</p>
+          </div>
+        </div>
+        <div class="servicio-card__info">
+          <p class="servicio-card__nombre">Actualización de Hardware</p>
+          <p class="servicio-card__desc">Cambio o mejora de RAM, SSD, GPU y otros componentes.</p>
+          <div class="servicio-card__footer">
+            <span class="servicio-card__precio">S/ 50</span>
+            <input type="checkbox" class="servicio-card__checkbox" data-precio="50" data-nombre="Actualización de Hardware">
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- CALCULADORA STICKY -->
+    <div class="calculadora" id="calculadora">
+      <div class="calculadora__info">
+        <span class="calculadora__label">Servicios seleccionados</span>
+        <span class="calculadora__servicios" id="listaServicios">Ninguno aún — selecciona arriba</span>
+      </div>
+      <div class="calculadora__total" id="totalPrecio">S/ 0</div>
+      <div class="calculadora__acciones">
+        <button class="calculadora__limpiar" onclick="limpiarSeleccion()">Limpiar</button>
+        <button class="boton boton--primario" onclick="cotizar()">Cotizar</button>
+      </div>
+    </div>
+
+  </section>
+
+  <script>
+    function toggleCard(card, index) {
+      const checkbox = card.querySelector('.servicio-card__checkbox');
+      // Evitar doble toggle si el click fue directo en el checkbox
+      if (event.target === checkbox) return;
+      checkbox.checked = !checkbox.checked;
+      card.classList.toggle('seleccionada', checkbox.checked);
+      calcularTotal();
+    }
+
+    // Cuando el checkbox es clickeado directamente
+    document.querySelectorAll('.servicio-card__checkbox').forEach(cb => {
+      cb.addEventListener('change', function() {
+        const card = this.closest('.servicio-card');
+        card.classList.toggle('seleccionada', this.checked);
+        calcularTotal();
+      });
+    });
+
+    function calcularTotal() {
+      const checks = document.querySelectorAll('.servicio-card__checkbox:checked');
+      let total = 0;
+      let nombres = [];
+
+      checks.forEach(cb => {
+        total += parseInt(cb.dataset.precio);
+        nombres.push(cb.dataset.nombre);
+      });
+
+      document.getElementById('totalPrecio').textContent = `S/ ${total}`;
+      document.getElementById('listaServicios').textContent =
+        nombres.length > 0 ? nombres.join(' + ') : 'Ninguno aún — selecciona arriba';
+    }
+
+    function limpiarSeleccion() {
+      document.querySelectorAll('.servicio-card__checkbox').forEach(cb => {
+        cb.checked = false;
+        cb.closest('.servicio-card').classList.remove('seleccionada');
+      });
+      calcularTotal();
+    }
+
+    function cotizar() {
+      const checks = document.querySelectorAll('.servicio-card__checkbox:checked');
+      if (checks.length === 0) {
+        alert('Selecciona al menos un servicio para cotizar.');
+        return;
+      }
+      const total = document.getElementById('totalPrecio').textContent;
+      const lista = document.getElementById('listaServicios').textContent;
+      alert(`Cotización:\n\n${lista}\n\nTotal: ${total}\n\nNos contactaremos contigo pronto.`);
+    }
+  </script>
+
+</body>
+</html>
